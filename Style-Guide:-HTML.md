@@ -2,18 +2,6 @@
 
 We use the the HTML 5 Doctype to enforce standards mode and more consistent rendering in every browser possible with this simple doctype at the beginning of every HTML page.
 
-<!-- Example: Yep -->
-<!DOCTYPE html>
-  <html>
-    <head>
-        <title>Page Title</title>
-    </head>
-    <body>
-        <img src="images/web-dev-logo" alt="Company">
-        <h1 class="hello-world">Hello, world!</h1>
-    </body>
-</html>
-
 Language Attribute
 
 Given that our applications have a local audience, we set this <html> attribute dynamically given a user's language preferences.
