@@ -245,13 +245,13 @@ It may not always be appropriate to use the <figure> element, though. For exampl
 
 <!-- Example: Yep (without figcaption) -->
 <figure>
-    <img src="/orang-utan.jpg" alt="Baby Orang Utan hanging from a rope">
+    <img src="/" alt="Baby Orang Utan hanging from a rope">
 </figure>
 
 <!-- Example: Yep -->
 <figure>
-    <img src="/macaque.jpg" alt="Macaque in the trees">
-    <figcaption>A cheeky macaque, Lower Kintaganban River, Borneo. Original by <a href="http://www.flickr.com/photos/rclark/">Richard Clark</a></figcaption>
+    <img src="" alt="Macaque in the trees">
+    <figcaption>A cheeky macaque, Lower Kintaganban River, Borneo. Original by <a href="#">Richard Clark</a></figcaption>
 </figure>
 
 Footer
