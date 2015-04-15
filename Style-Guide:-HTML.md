@@ -9,7 +9,7 @@ We use the the HTML 5 Doctype to enforce standards mode and more consistent rend
         <title>Page Title</title>
     </head>
     <body>
-        <img src="images/company-logo.png" alt="Company">
+        <img src="images/web-dev-logo" alt="Company">
         <h1 class="hello-world">Hello, world!</h1>
     </body>
 </html>
