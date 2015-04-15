@@ -127,14 +127,14 @@ Markup can be tricky and to some of our earlier principles, we strive to be clea
 
 HTML Comments
 
-While more rare than Sass/CSS comments in production files and questionable, we write every in-line/explanative HTML comment as such:
+While more rare than CSS comments in production files and questionable, we write every in-line/explanative HTML comment as such:
 
 <!-- wrapping for positioning/responsive purposes -->
 <div class="header-wrapper">
   <header class="header header-global">
       <h1 class="header-logo header-logo-product">
         <!-- need to clear document flow -->
-        <img class="logo-product-image clearfix" src="company.png" alt="Company">
+        <img class="logo-product-image clearfix" src="" alt="Company">
         <span class="logo-product-name">Product Name</span>
       </h1>
   </header>
