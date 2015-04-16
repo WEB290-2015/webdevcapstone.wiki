@@ -11,19 +11,19 @@ Team Members:
  2. No discussion of what the goals of the website should be
  3. No discussion of what the purpose of the website should be
 2. Mashup of a website
- a. No version control
- b. Inconsistent menu across all pages
- c. Call to Action buttons very generic
- d. Links on the site not working
- e. Proposal to rebrand colors – Need to stay with corporate colors 
- f. All members of the team seem to be working on independent versions of the site
+ 1. No version control
+ 2. Inconsistent menu across all pages
+ 3. Call to Action buttons very generic
+ 4. Links on the site not working
+ 5. Proposal to rebrand colors – Need to stay with corporate colors 
+ 6. All members of the team seem to be working on independent versions of the site
 3. Need to communicate on voice on the website.  Layout needs to be consistent.
 4. A good strong navigation is developed.  Use this to explode out and make the content relevant to our audience.  
- a. Keep asking yourself: 
-  i. “When I come to the Web Development and Digital Media website I want to ____________________ so I can _______________________.”
-  ii. Think job story.
-  iii. What are the features of the website?
-  iv. What are the benefits for the website visitor?
+ 1. Keep asking yourself: 
+  1. “When I come to the Web Development and Digital Media website I want to ____________________ so I can _______________________.”
+  2. Think job story.
+  3. What are the features of the website?
+  4. What are the benefits for the website visitor?
 5. Is it crystal clear:
  a. What the page is about?
  b. Who the page is for?
