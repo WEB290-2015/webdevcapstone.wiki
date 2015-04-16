@@ -7,9 +7,9 @@ Team Members:
 * Patrick McMahon
 
 1. Presentation
- a. Disjointed presentation of pieces and parts of the website
- b. No discussion of what the goals of the website should be
- c. No discussion of what the purpose of the website should be
+ 1. Disjointed presentation of pieces and parts of the website
+ 2. No discussion of what the goals of the website should be
+ 3. No discussion of what the purpose of the website should be
 2. Mashup of a website
  a. No version control
  b. Inconsistent menu across all pages
