@@ -1,4 +1,4 @@
-## Feedback for Presentation Web Development and Digital Media
+### Feedback for Presentation Web Development and Digital Media
 Team Members:
 * David Neal
 * Melissa Waltner
