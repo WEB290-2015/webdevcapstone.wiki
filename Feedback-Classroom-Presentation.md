@@ -25,27 +25,27 @@ Team Members:
   3. What are the features of the website?
   4. What are the benefits for the website visitor?
 5. Is it crystal clear:
- a. What the page is about?
- b. Who the page is for?
- c. What the user should do here? 
- d. Reasons clearly stated? 
- e. Is there any jargon used? 
- f. Any language that you wouldn’t use in a conversation with your friend? 
- g. How can we improve clarity?
+ 1. What the page is about?
+ 2. Who the page is for?
+ 3. What the user should do here? 
+ 4. Reasons clearly stated? 
+ 5. Is there any jargon used? 
+ 6. Any language that you wouldn’t use in a conversation with your friend? 
+ 7. How can we improve clarity?
 6. Motivation and value
- a. Are the benefits of taking action clear? 
- b. What else could be done to increase user motivation? 
- c. Can we use any persuasion triggers?
+ 1. Are the benefits of taking action clear? 
+ 2. What else could be done to increase user motivation? 
+ 3. Can we use any persuasion triggers?
 7. Friction and anxiety
- a. How can we make it simpler? 
- b. Are we doing a good enough job explaining why the user needs to fill out all these form fields? 
- c. Is it clear what happens next? 
+ 1. How can we make it simpler? 
+ 2. Are we doing a good enough job explaining why the user needs to fill out all these form fields? 
+ 3. Is it clear what happens next? 
 8. Distraction
- a. Is there anything on the page that is not helping the user take most wanted action? 
-  i. Can we get rid of it? 
- b. Is there any animation, automatic movement? 
-  i. Can we kill it? 
- c. Are the most important things dominant?
+ 1. Is there anything on the page that is not helping the user take most wanted action? 
+  2. Can we get rid of it? 
+ 3. Is there any animation, automatic movement? 
+  4. Can we kill it? 
+ 5. Are the most important things dominant?
 9. Findability is a critical success factor for overall usability. 
 10. If users can’t find what they need through some combination of browsing, searching, and asking, then the site fails. 
 11. Efficient content management and clear policies and procedures are essential.
