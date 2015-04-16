@@ -71,7 +71,7 @@ Team Members:
  2. Links appear to cover all of the major bases, so that is a huge step forward from the last presentation.  
  3. Validation, spell checking, semantic html, professionalism in indentation and comments, basic responsive design -- all of those basics seem to be there which makes my heart happy, happy!
 2. Need to create and communicate a basic wireframe for all of the pages 
- 1. (let's put the homepage on the back burner for now -- imo it can be different).  &lt;header&gt;&lt;nav&gt;&lt;div id="main"&gt&lt;footer&gt;.    
+ 1. (let's put the homepage on the back burner for now -- imo it can be different).  &lt;header&gt; &lt;nav&gt; &lt;div id="main"&gt; &lt;footer&gt;.    
  2. The main section might have 1 or 2 columns depending on the content of the page.  But the header, nav, and the footer need to be coded so they can later be styled the same on all pages.  imo, the footer could/should also have a basic nav.  That needs to be decided upon and explained to the client right up front.
 3. After deciding the basic wireframe, I'd divide up the content for the pages identified in the nav between the members so they can divide and conquer the details.  
  1. I think they did that, but I am still not clear on which students are covering which sections.
