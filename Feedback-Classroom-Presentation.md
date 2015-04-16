@@ -1,10 +1,10 @@
 Feedback for Presentation Web Development and Digital Media
 Team Members:
-1. David Neal
-2. Melissa Waltner
-3. Jake Heckey
-4. Calvin Norwood
-5. Patrick McMahon
+* David Neal
+* Melissa Waltner
+* Jake Heckey
+* Calvin Norwood
+* Patrick McMahon
 
 1. Presentation
  a. Disjointed presentation of pieces and parts of the website
